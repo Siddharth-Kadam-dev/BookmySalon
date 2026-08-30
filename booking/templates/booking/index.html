@@ -1,0 +1,427 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookmySalon</title>
+
+    <link rel="stylesheet" href="{% static 'booking/style.css' %}">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <span>BOOK</span>
+            <small>mySalon</small>
+        </div>
+
+        <nav class="nav-links" id="navLinks">
+
+            <a href="{% url 'home' %}#home">Home</a>
+            <a href="{% url 'home' %}#services">Services</a>
+            <a href="{% url 'home' %}#about">About</a>
+            <a href="{% url 'home' %}#contact">Contact</a>
+
+            <a href="{% url 'book_appointment' %}" class="mobile-book">Book Appointment</a>
+
+        </nav>
+
+        <a href="{% url 'book_appointment' %}" class="book-btn">
+            Book Appointment
+        </a>
+
+        <button class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <main id="home">
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="subtitle">
+                    ✦ BEAUTY • STYLE • CONFIDENCE
+                </p>
+
+                <h1>
+                    Your Beauty,<br>
+                    <span>Your Way.</span>
+                </h1>
+
+                <p class="hero-text">
+                    Experience premium beauty and grooming services
+                    with professionals who care about your style.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="{% url 'book_appointment' %}" class="primary-btn">
+                        Book Appointment
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#services" class="secondary-btn">
+                        Explore Services
+                    </a>
+
+                </div>
+
+                <div class="rating">
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <div>
+                        <strong>4.9/5</strong>
+                        <span>from 2,000+ happy customers</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= STATS ================= -->
+
+        <section class="stats">
+
+            <div class="stat">
+                <h2>10+</h2>
+                <p>Years Experience</p>
+            </div>
+
+            <div class="stat">
+                <h2>25K+</h2>
+                <p>Happy Customers</p>
+            </div>
+
+            <div class="stat">
+                <h2>15+</h2>
+                <p>Beauty Experts</p>
+            </div>
+
+            <div class="stat">
+                <h2>4.9</h2>
+                <p>Average Rating</p>
+            </div>
+
+        </section>
+
+
+        <!-- ================= SERVICES ================= -->
+
+        <section class="services-section" id="services">
+
+            <div class="section-heading">
+
+                <p>OUR SERVICES</p>
+
+                <h2>
+                    Everything You Need
+                    <br>
+                    To Look Your Best
+                </h2>
+
+            </div>
+
+
+            <div class="services-grid">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-scissors"></i>
+                    </div>
+
+                    <h3>Hair Styling</h3>
+
+                    <p>
+                        Professional cuts, styling and treatments
+                        designed for your personality.
+                    </p>
+
+                    <div class="service-bottom">
+                        <span>From ₹300</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-face-smile"></i>
+                    </div>
+
+                    <h3>Facial & Skin</h3>
+
+                    <p>
+                        Refresh your skin with our premium
+                        facial and skincare treatments.
+                    </p>
+
+                    <div class="service-bottom">
+                        <span>From ₹500</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-hand-sparkles"></i>
+                    </div>
+
+                    <h3>Manicure & Pedicure</h3>
+
+                    <p>
+                        Relaxing nail care treatments for
+                        perfectly polished hands and feet.
+                    </p>
+
+                    <div class="service-bottom">
+                        <span>From ₹400</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+
+                    <h3>Makeup</h3>
+
+                    <p>
+                        Professional makeup for parties,
+                        events and special occasions.
+                    </p>
+
+                    <div class="service-bottom">
+                        <span>From ₹800</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="about" id="about">
+
+            <div class="about-image">
+                <div class="image-box">
+                    <span>EST.</span>
+                    <strong>2016</strong>
+                </div>
+            </div>
+
+            <div class="about-content">
+
+                <p class="section-label">
+                    WHY CHOOSE BookmySalon
+                </p>
+
+                <h2>
+                    More Than A Salon,
+                    <br>
+                    It's Your Time.
+                </h2>
+
+                <p>
+                    At BookmySalon, we believe beauty is not just about
+                    appearance. It's about feeling confident,
+                    relaxed and completely yourself.
+                </p>
+
+                <div class="features">
+
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Experienced Professionals</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Premium Products</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Personalized Services</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Easy Online Booking</span>
+                    </div>
+
+                </div>
+
+                <a href="{% url 'book_appointment' %}" class="primary-btn">
+                    Book Your Visit
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= BOOKING CTA ================= -->
+
+        <section class="booking" id="booking">
+
+            <div>
+
+                <p>READY FOR A CHANGE?</p>
+
+                <h2>
+                    Your Next Look
+                    <br>
+                    Starts Here.
+                </h2>
+
+                <p class="booking-text">
+                    Choose your service, pick your professional,
+                    select your time and you're done.
+                </p>
+
+                <a href="{% url 'book_appointment' %}" class="primary-btn">
+                    Book Appointment
+                    <i class="fa-solid fa-calendar-check"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer id="contact">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <div class="logo">
+                    <span>BOOK</span>
+                    <small>mySalon</small>
+                </div>
+
+                <p>
+                    Premium beauty and grooming,
+                    made simple.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Quick Links</h4>
+
+                <a href="{% url 'home' %}#home">Home</a>
+                <a href="{% url 'home' %}#services">Services</a>
+                <a href="{% url 'home' %}#about">About</a>
+                <a href="{% url 'book_appointment' %}">Book Now</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Contact</h4>
+
+                <p>📍 Kolhapur, Maharashtra</p>
+                <p>📞 +91 98765 43210</p>
+                <p>✉ hello@BookmySalon.com</p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Follow Us</h4>
+
+                <div class="socials">
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 BookmySalon. All rights reserved.
+            </p>
+
+            <p>
+                Made with ✦ for beautiful moments.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="{% static 'booking/script.js' %}"></script>
+
+</body>
+
+</html>
